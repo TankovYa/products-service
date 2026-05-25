@@ -1,8 +1,8 @@
-plugins {
+    plugins {
     kotlin("jvm") version "1.9.24"
     kotlin("plugin.spring") version "1.9.24"
-    id("org.springframework.boot") version "3.3.0"
-    id("io.spring.dependency-management") version "1.1.5"
+    id("org.springframework.boot") version "3.4.2"
+    id("io.spring.dependency-management") version "1.1.7"
 }
 version = "0.0.1-SNAPSHOT"
 
@@ -41,10 +41,9 @@ tasks.withType<Test> {
     useJUnitPlatform()
 }
 tasks.bootJar {
-    enabled = false
+    enabled = true
 }
 
 tasks.jar {
-    enabled = true
-    archiveClassifier.set("")
+    enabled = false
 }
